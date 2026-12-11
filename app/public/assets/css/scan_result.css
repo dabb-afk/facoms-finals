@@ -1,0 +1,54 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: #f0f3f7;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.scan-container {
+    text-align: center;
+}
+
+.scan-box {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    width: 400px;
+}
+
+.scan-box.success {
+    border-left: 8px solid #28a745;
+}
+
+.scan-box.error {
+    border-left: 8px solid #dc3545;
+}
+
+.scan-box h2 {
+    margin-top: 0;
+}
+
+.scan-box p {
+    color: #444;
+    font-size: 15px;
+}
+
+button {
+    margin-top: 20px;
+    background: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #0056b3;
+}
